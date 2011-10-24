@@ -1,4 +1,4 @@
-**# 3. HDIV**
+# **3. HDIV**
 ## **3.1 Introduction**
 In order to solve web application vulnerabilities we have created **HDIV (HTTP Data Integrity Validator) open-source project**.
 
@@ -10,13 +10,13 @@ The **security functionalities added to the web applications** are these:
 
 * **Editable data validation:** HDIV eliminates to a large extent the risk originated by attacks of type _Cross-site scripting (XSS)_ and _SQL Injection_ using generic validations of the editable data (text and textarea).
 
-As there isn't any base in editable data to validate the information, the user will have to configurate generic validations through rules in XML format, reducing or eliminating the risk against attacks based on the defined restrictions. See _chapter 7.1.2.4 - hdiv-validations.xml_.
+* As there isn't any base in editable data to validate the information, the user will have to configurate generic validations through rules in XML format, reducing or eliminating the risk against attacks based on the defined restrictions. See _chapter 7.1.2.4 - hdiv-validations.xml_.
 
-Unlike the traditional solution where validations are applied to each field through the Commons Validator [11], and where the probability of a human error is very high, HDIV allows to apply generic rules that avoid to a large extent the risk within these data types. Anyway, it is advisable to use existing solutions such as the Struts’ validator and Struts’ tag libraries to avoid _Cross-site scripting (XSS)_ attacks and to use prepared statements to avoid _SQL injection_ in the data access layer.
+* Unlike the traditional solution where validations are applied to each field through the Commons Validator [11], and where the probability of a human error is very high, HDIV allows to apply generic rules that avoid to a large extent the risk within these data types. Anyway, it is advisable to use existing solutions such as the Struts’ validator and Struts’ tag libraries to avoid _Cross-site scripting (XSS)_ attacks and to use prepared statements to avoid _SQL injection_ in the data access layer.
 
-The responsability of showing error messages on the user screen, if the HDIV validator detects not allowed values in editable fields, is delegated to the errors handler and this handler will show them in the input form.
+* The responsability of showing error messages on the user screen, if the HDIV validator detects not allowed values in editable fields, is delegated to the errors handler and this handler will show them in the input form.
 
-Check the following address [5.1] for example to obtain more information about the Struts validator. You must consider your Struts version to check the correct user guide.
+* Check the following address [5.1] for example to obtain more information about the Struts validator. You must consider your Struts version to check the correct user guide.
 
 * **Confidentiality:** HDIV guarantees the confidentiality of the data as well. Usually lots of the data sent to the client has key information for the attackers such as database registry identifiers, column or table names, web directories, etc.
 
