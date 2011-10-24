@@ -1,4 +1,6 @@
 # **2. State of the art**
 All the vulnerabilities presented before can be solved through a proper input validation. There are solutions for this but most of them are custom solutions and developers have to create a new solution for each use case. Also we must add that it’s highly probable that developers forget a validation in some points of the web application.
+
 In order to solve this problem there are some global solutions. Web application framework validators can be useful to solve problems like _SQL Injection_ or _XSS_ but it’s limited to type validation. We can’t solve parameter tampering through Struts’ validator.
+
 With these validators we can assure that a parameter it’s an integer but we can’t know if the value it’s the same that the server sent to the client. In other words, we can’t assure server data integrity. Avoiding this vulnerability manually implies a great development effort and it is likely to fail in some pages because it is very difficult to test the correct programming of each page.
