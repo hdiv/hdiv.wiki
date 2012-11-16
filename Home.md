@@ -22,3 +22,4 @@
 
 **[Appendix B: Composite validator example for Spring MVC](http://github.com/hdiv/hdiv/wiki/Appendix-B:-Composite-validator-example-for-Spring-MVC)**
 
+**[Appendix C: Ajax](https://github.com/hdiv/hdiv/wiki/Appendix-C:-Ajax)**
