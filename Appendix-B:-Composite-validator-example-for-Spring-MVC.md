@@ -1,6 +1,7 @@
 # **Appendix B: Composite validator example for Spring MVC**
 CompositeValidator.java
 
+```java
     import org.springframework.validation.Errors;
     import org.springframework.validation.Validator;
 
@@ -40,9 +41,11 @@ CompositeValidator.java
 		this.validators = validators;
 	}
     }
+```
 
 Spring Configuration file:
 
+```xml
     <!--  application validator -->
     <bean id="saleValidator" class="org.springframework.webflow.samples.sellitem.SaleValidator"/>
 	
@@ -66,4 +69,4 @@ Spring Configuration file:
             <ref bean="compositeValidator"/>
         </property>
     </bean>
-
+```
