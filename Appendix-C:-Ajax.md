@@ -56,4 +56,14 @@ In order to test this functionality check this page out:
 
 * https://github.com/hdiv/spring-mvc-showcase/blob/master/src/main/webapp/WEB-INF/views/partialform.jsp#L103
 
-This parameter tells Hdiv that a new state must not be created for the form. Instead of that it has to update the existing one. 
+This parameter tells Hdiv that a new state must not be created for the form. Instead of that it has to update the existing one.
+
+### 3.1 RandomName
+
+If **randomName** functionality is activated in hdiv-config.xml, '_MODIFY_HDIV_STATE_' parameter name is random too.
+The random value is stored in 'modifyHDIVStateParameter' attibute. Usage example:
+```xml
+<c:url var="suggestTypeUrl" value="/partialform/suggest.json">
+    <c:param name="${modifyHDIVStateParameter}" value="${hdivFormStateId}" />
+</c:url>
+```
